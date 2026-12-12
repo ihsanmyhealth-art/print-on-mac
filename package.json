@@ -1,0 +1,29 @@
+{
+  "name": "print-on-chromebook",
+  "version": "1.0.0",
+  "description": "Print Preprocessor by Dr. Ihsan",
+  "author": "Dr. Ihsan",
+  "main": "main.js",
+  "scripts": {
+    "build:mac": "electron-builder --mac --universal"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.local.printonchromebook",
+    "productName": "Print On Chromebook",
+    "files": [
+      "main.js",
+      "index.html",
+      "package.json"
+    ],
+    "mac": {
+      "identity": null,
+      "target": [
+        "dmg"
+      ]
+    }
+  }
+}
